@@ -18,7 +18,7 @@ export const PRODUCTS: Product[] = [
     ritual: "Hold by the warm brass collar, letting your palm register its reassuring weight. Brush with slow, intentional circular sweeps. Rinse with warm water and store upright in an open ceramic or brass container to allow the cedar's natural resins to breathe.",
     packaging: "Encased in an unbleached cotton envelope hand-stamped with marigold dyes and placed inside a slide-out rigid tube of gold-pressed recycled paperboard.",
     sourcing: "Cedar wood is salvaged from fallen branches in Himachali temple grounds; brass is cast in small artisanal foundries in Moradabad, Uttar Pradesh.",
-    image: "/src/assets/images/neem_saffron_toothpaste_1783887915243.jpg",
+    image: "/assets/images/neem_saffron_toothpaste_1783887915243.jpg",
     scentProfile: {
       primary: "Earthy Cedarwood",
       secondary: "Warmed Metal",
@@ -45,7 +45,7 @@ export const PRODUCTS: Product[] = [
     ritual: "Squeeze a small, pea-sized portion onto your wood toothbrush. Cleanse with focus for two entire minutes. Inhale the aromatic steam of mint, clove, and warm saffron as you rinse.",
     packaging: "A beautiful, squeeze-fold pure aluminum tube decorated with a repeating marigold-garland motif in gold foil, fitted with an octagonal brass cap.",
     sourcing: "Saffron threads are hand-plucked during the autumn bloom in Pampore, Kashmir; organic Neem leaves are sourced from community co-ops in Rajasthan.",
-    image: "/src/assets/images/neem_saffron_toothpaste_1783887915243.jpg",
+    image: "/assets/images/neem_saffron_toothpaste_1783887915243.jpg",
     scentProfile: {
       primary: "Autumnal Saffron",
       secondary: "Clove & Holy Basil",
@@ -71,7 +71,7 @@ export const PRODUCTS: Product[] = [
     ritual: "Glid the block over warm, wet skin, allowing the exposed vetiver root fibers to gently massage your shoulders and pressure points. Let the dense chandan steam settle in your lungs for one minute before a pure, cool rinse.",
     packaging: "Wrapped by hand in wax paper, sealed with a red wax emblem, and enclosed in a rigid, block-printed box made of hand-loomed khadi cotton paper.",
     sourcing: "Sandalwood is legally cultivated and distilled under Karnataka state supervision; Vetiver roots are wild-harvested along riverbanks in Bihar.",
-    image: "/src/assets/images/sandalwood_soap_1783887890667.jpg",
+    image: "/assets/images/sandalwood_soap_1783887890667.jpg",
     scentProfile: {
       primary: "Creamy Mysore Sandalwood",
       secondary: "Damp Earthy Vetiver",
@@ -97,7 +97,7 @@ export const PRODUCTS: Product[] = [
     ritual: "Trim the cotton wick to 1/4 inch before each burn. Allow the candle to burn for at least 2 hours on its first lighting to create an even pool of wax. Sip warm tea and let your gaze rest on the golden light reflecting through the brass jaali.",
     packaging: "Wrapped in deep maroon velvet fabric, secured with a golden thread, and nested inside a luxury hard-shell box with gold-foil paisley borders.",
     sourcing: "Jasmine absolute is distilled in Madurai, Tamil Nadu; the heavy brass container is hand-carved by hereditary metal craftsmen in Jodhpur, Rajasthan.",
-    image: "/src/assets/images/jasmine_candle_1783887903028.jpg",
+    image: "/assets/images/jasmine_candle_1783887903028.jpg",
     scentProfile: {
       primary: "Bloomed Jasmine Sambac",
       secondary: "Green Cardamom & Oudh",

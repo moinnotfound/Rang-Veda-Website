@@ -19,6 +19,7 @@ export default function Header({ cartCount, onCartClick, onNavClick }: HeaderPro
   const navItems = [
     { label: "The Collection", id: "shop-section" },
     { label: "Ritual Alchemist", id: "alchemist-section" },
+    { label: "Photo Folder", id: "photo-folder-section" },
     { label: "Our Sourcing", id: "sourcing-section" },
     { label: "The Journal", id: "journal-section" }
   ];
@@ -59,7 +60,7 @@ export default function Header({ cartCount, onCartClick, onNavClick }: HeaderPro
 
         {/* Elegant Navigation Links - Desktop */}
         <nav className="hidden md:flex items-center gap-8 text-[11px] tracking-[0.2em] uppercase font-medium text-[#211915]/80">
-          {navItems.slice(0, 2).map((item) => (
+          {navItems.slice(0, 3).map((item) => (
             <button
               key={item.id}
               onClick={() => handleNav(item.id)}
@@ -90,7 +91,7 @@ export default function Header({ cartCount, onCartClick, onNavClick }: HeaderPro
         {/* Right Nav & Utilities */}
         <div className="flex items-center gap-4 md:gap-8">
           <nav className="hidden md:flex items-center gap-8 text-[11px] tracking-[0.2em] uppercase font-medium text-[#211915]/80">
-            {navItems.slice(2).map((item) => (
+            {navItems.slice(3).map((item) => (
               <button
                 key={item.id}
                 onClick={() => handleNav(item.id)}

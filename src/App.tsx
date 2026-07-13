@@ -25,6 +25,7 @@ import ProductCard from "./components/ProductCard";
 import ProductDetailModal from "./components/ProductDetailModal";
 import CartDrawer from "./components/CartDrawer";
 import RitualAlchemist from "./components/RitualAlchemist";
+import PhotoFolder from "./components/PhotoFolder";
 
 export default function App() {
   const [cartItems, setCartItems] = useState<CartItem[]>([]);
@@ -34,10 +35,10 @@ export default function App() {
 
   // Helper variables for generated assets
   const assets = {
-    hero: "/src/assets/images/hero_banner_1783887877901.jpg",
-    soap: "/src/assets/images/sandalwood_soap_1783887890667.jpg",
-    candle: "/src/assets/images/jasmine_candle_1783887903028.jpg",
-    toothpaste: "/src/assets/images/neem_saffron_toothpaste_1783887915243.jpg"
+    hero: "/assets/images/hero_banner_1783887877901.jpg",
+    soap: "/assets/images/sandalwood_soap_1783887890667.jpg",
+    candle: "/assets/images/jasmine_candle_1783887903028.jpg",
+    toothpaste: "/assets/images/neem_saffron_toothpaste_1783887915243.jpg"
   };
 
   // 1. ADD TO BASKET SINGLE ITEM
@@ -352,6 +353,16 @@ export default function App() {
               MYSORE, STATE OF KARNATAKA COORDINATES: 12.2958° N, 76.6394° E
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* PHOTO ARCHIVE CABINET FOLDER */}
+      <section id="photo-folder-section" className="w-full bg-[#EAD8B1]/10 border-t border-b border-[#D9A441]/20 py-20 px-4 md:px-8">
+        <div className="max-w-7xl mx-auto">
+          <PhotoFolder 
+            onAddToCart={(p) => handleAddToCart(p, 1)} 
+            onViewProductDetails={(p) => setSelectedProduct(p)} 
+          />
         </div>
       </section>
 
