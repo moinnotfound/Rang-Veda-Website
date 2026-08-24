@@ -1,6 +1,6 @@
 {
-  "name": "Rang & Veda",
-  "description": "Desi-Maximalist Luxury Personal Care Brand selling premium toothbrushes, toothpastes, soaps, and candles inspired by heritage Vedic wellness and modern sensory rituals.",
+  "name": "Rang & Veda Lexicon",
+  "description": "An educational compendium and awareness platform decoding Vedic, Ayurvedic, and natural botanical terminology in modern cosmetics and skincare formulations.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
